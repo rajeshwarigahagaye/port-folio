@@ -1,3 +1,7 @@
+import boycDramaDiaryImage from './appImages/boyc-drama-diary.png';
+import kittyWorldImage from './appImages/kitty-world.png';
+import todoImage from './appImages/todo.png';
+
 export const personal = {
   name: 'Rajeshwari R. Gahagaye',
   title: 'Frontend Developer',
@@ -7,8 +11,8 @@ export const personal = {
   location: 'Nagpur, Maharashtra',
   email: 'rajeshwarigahagaye@gmail.com',
   phone: '8605268312',
-  github: undefined,
-  linkedin: undefined,
+  github: 'https://github.com/rajeshwarigahagaye',
+  linkedin: 'www.linkedin.com/in/rajeshwari-gahagaye-1b4952250',
   portfolio: undefined,
   resumePath: '/resume.pdf',
 };
@@ -116,8 +120,8 @@ export const projects: Project[] = [
     blurb: 'A task-management application with CRUD operations for daily tasks.',
     description:
       'A task-management application that demonstrates complete CRUD operations. Users can create, view, update, and delete daily tasks through a straightforward interface.',
-    image: 'https://images.pexels.com/photos/131979/pexels-photo-131979.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    imageAlt: 'Handwritten to-do list in a notebook',
+    image: todoImage,
+    imageAlt: 'Pastel kawaii to-do list dashboard',
     tags: ['React.js', 'Node.js', 'Express.js', 'MongoDB'],
     features: ['Create new tasks', 'View task list', 'Update existing tasks', 'Delete completed or unwanted tasks'],
   },
@@ -127,10 +131,11 @@ export const projects: Project[] = [
     blurb: 'A personal diary for recording and reviewing movies and television series.',
     description:
       'A personal diary concept for recording watched movies and television series, with an interface designed around organizing and revisiting personal reviews.',
-    image: 'https://images.pexels.com/photos/1790556/pexels-photo-1790556.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    imageAlt: 'Neon cinema sign glowing at night',
+    image: boycDramaDiaryImage,
+    imageAlt: 'BOYC drama diary dashboard',
     tags: ['Full-Stack'],
     features: ['Record movies and television series', 'Personal diary-style entries', 'Review-focused layout', 'Responsive browsing experience'],
+    demo: 'https://boyc.vercel.app',
   },
   {
     id: 'kitty-chat',
@@ -138,8 +143,8 @@ export const projects: Project[] = [
     blurb: 'A React-based animal-image chat application built as a frontend skill-development project.',
     description:
       'A React-based chat-style application using animal images as a playful visual theme. The project focuses on building a friendly interface, reusable UI patterns, and responsive frontend layouts.',
-    image: 'https://images.pexels.com/photos/45170/kittens-cat-cat-puppy-rush-45170.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    imageAlt: 'Group of kittens playing on grass',
+    image: kittyWorldImage,
+    imageAlt: 'Kitty World cute chat dashboard',
     tags: ['React.js'],
     features: ['React-based interface', 'Animal-image visual theme', 'Chat-style layout', 'Frontend practice project'],
   },

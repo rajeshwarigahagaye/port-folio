@@ -39,10 +39,13 @@ export function ProjectsPage() {
   const [databaseError, setDatabaseError] = useState(false);
 
   useEffect(() => {
+    const client = supabase;
+    if (!client) return;
+
     let mounted = true;
 
     const loadProjects = async () => {
-      const { data, error } = await supabase
+      const { data, error } = await client
         .from('portfolio_projects')
         .select('slug, title, blurb, description, image_url, image_alt, tags, features, github_url, demo_url')
         .order('sort_order', { ascending: true });
