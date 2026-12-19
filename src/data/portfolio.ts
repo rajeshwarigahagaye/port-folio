@@ -147,6 +147,7 @@ export const projects: Project[] = [
     imageAlt: 'Kitty World cute chat dashboard',
     tags: ['React.js'],
     features: ['React-based interface', 'Animal-image visual theme', 'Chat-style layout', 'Frontend practice project'],
+     demo: 'https://kitty-chat.vercel.app/',
   },
   {
     id: 'vrindavan-farms',
